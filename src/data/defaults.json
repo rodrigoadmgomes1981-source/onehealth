@@ -1,0 +1,868 @@
+{
+ "id": [
+  {
+   "k": "hospital",
+   "l": "Nome do hospital",
+   "v": "Hospital (exemplo)"
+  },
+  {
+   "k": "cnes",
+   "l": "CNES",
+   "v": ""
+  },
+  {
+   "k": "municipio",
+   "l": "Município / UF",
+   "v": ""
+  },
+  {
+   "k": "gestao",
+   "l": "Gestão (municipal, estadual, dupla)",
+   "v": "Municipal"
+  },
+  {
+   "k": "inicio",
+   "l": "Mês previsto de abertura",
+   "v": "jan/2027"
+  },
+  {
+   "k": "resp",
+   "l": "Responsável pelo preenchimento",
+   "v": ""
+  }
+ ],
+ "leitos": [
+  {
+   "k": "clin_adulto",
+   "l": "Clínica médica adulto",
+   "ex": 30,
+   "at": 10,
+   "oc": 0.85,
+   "tmp": 5.5
+  },
+  {
+   "k": "cir_adulto",
+   "l": "Cirúrgico adulto",
+   "ex": 20,
+   "at": 10,
+   "oc": 0.85,
+   "tmp": 2.5
+  },
+  {
+   "k": "ped",
+   "l": "Pediátrico",
+   "ex": 10,
+   "at": 2,
+   "oc": 0.75,
+   "tmp": 4
+  },
+  {
+   "k": "obst",
+   "l": "Obstétrico (alojamento conjunto)",
+   "ex": 12,
+   "at": 3,
+   "oc": 0.75,
+   "tmp": 2
+  },
+  {
+   "k": "hd",
+   "l": "Hospital-dia cirúrgico",
+   "ex": 0,
+   "at": 8,
+   "oc": 0.8,
+   "tmp": 0.5
+  },
+  {
+   "k": "obs_adulto",
+   "l": "Observação PS adulto",
+   "ex": 8,
+   "at": 2,
+   "oc": 0.8,
+   "tmp": 1
+  },
+  {
+   "k": "obs_ped",
+   "l": "Observação PS pediátrico",
+   "ex": 4,
+   "at": 0,
+   "oc": 0.7,
+   "tmp": 1
+  },
+  {
+   "k": "uti_a",
+   "l": "UTI adulto",
+   "ex": 10,
+   "at": 0,
+   "oc": 0.85,
+   "tmp": 7
+  },
+  {
+   "k": "uti_p",
+   "l": "UTI pediátrica",
+   "ex": 0,
+   "at": 6,
+   "oc": 0.75,
+   "tmp": 6
+  },
+  {
+   "k": "uti_n",
+   "l": "UTI neonatal",
+   "ex": 6,
+   "at": 4,
+   "oc": 0.8,
+   "tmp": 12
+  },
+  {
+   "k": "ucin",
+   "l": "UCI neonatal (convencional e canguru)",
+   "ex": 6,
+   "at": 0,
+   "oc": 0.75,
+   "tmp": 8
+  }
+ ],
+ "ps": [
+  {
+   "k": "cons_adulto",
+   "l": "Consultórios médicos adulto",
+   "v": 4,
+   "u": "salas"
+  },
+  {
+   "k": "cons_ped",
+   "l": "Consultórios médicos pediátricos",
+   "v": 2,
+   "u": "salas"
+  },
+  {
+   "k": "classif",
+   "l": "Salas de classificação de risco",
+   "v": 2,
+   "u": "salas"
+  },
+  {
+   "k": "vermelha",
+   "l": "Sala vermelha (emergência)",
+   "v": 3,
+   "u": "leitos"
+  },
+  {
+   "k": "amarela",
+   "l": "Sala amarela",
+   "v": 6,
+   "u": "leitos"
+  },
+  {
+   "k": "medicacao",
+   "l": "Sala de medicação",
+   "v": 12,
+   "u": "poltronas"
+  },
+  {
+   "k": "sutura",
+   "l": "Sala de sutura / procedimentos",
+   "v": 1,
+   "u": "salas"
+  },
+  {
+   "k": "inalacao",
+   "l": "Sala de inalação",
+   "v": 1,
+   "u": "salas"
+  },
+  {
+   "k": "isolamento",
+   "l": "Isolamento",
+   "v": 1,
+   "u": "leitos"
+  }
+ ],
+ "cc": [
+  {
+   "k": "salas",
+   "l": "Salas cirúrgicas",
+   "v": 4,
+   "u": "salas"
+  },
+  {
+   "k": "horas",
+   "l": "Horas de funcionamento por dia",
+   "v": 12,
+   "u": "h/dia"
+  },
+  {
+   "k": "dias",
+   "l": "Dias de funcionamento por mês",
+   "v": 22,
+   "u": "dias"
+  },
+  {
+   "k": "ocup",
+   "l": "Taxa de ocupação de sala alvo",
+   "v": 0.8,
+   "u": "%"
+  },
+  {
+   "k": "ppp",
+   "l": "Salas de parto (PPP)",
+   "v": 3,
+   "u": "salas"
+  },
+  {
+   "k": "rpa",
+   "l": "Leitos de RPA",
+   "v": 6,
+   "u": "leitos"
+  }
+ ],
+ "pa": [
+  {
+   "k": "adulto",
+   "l": "Atendimentos PA adulto por mês",
+   "v": 6500,
+   "f": "n"
+  },
+  {
+   "k": "ped",
+   "l": "Atendimentos PA pediátrico por mês",
+   "v": 2800,
+   "f": "n"
+  },
+  {
+   "k": "txobs",
+   "l": "Taxa de observação",
+   "v": 0.12,
+   "f": "p"
+  },
+  {
+   "k": "txint",
+   "l": "Taxa de internação a partir do PA",
+   "v": 0.07,
+   "f": "p"
+  },
+  {
+   "k": "vermelho",
+   "l": "Classificação vermelho (emergência)",
+   "v": 0.02,
+   "f": "p"
+  },
+  {
+   "k": "laranja",
+   "l": "Classificação laranja (muito urgente)",
+   "v": 0.08,
+   "f": "p"
+  },
+  {
+   "k": "amarelo",
+   "l": "Classificação amarelo (urgente)",
+   "v": 0.3,
+   "f": "p"
+  },
+  {
+   "k": "verde",
+   "l": "Classificação verde (pouco urgente)",
+   "v": 0.5,
+   "f": "p"
+  },
+  {
+   "k": "azul",
+   "l": "Classificação azul (não urgente)",
+   "v": 0.1,
+   "f": "p"
+  }
+ ],
+ "amb": [
+  {
+   "k": "cm",
+   "l": "Clínica médica",
+   "turnos": 21,
+   "cons": 1200,
+   "prim": 0.4,
+   "ind": 0.0
+  },
+  {
+   "k": "pediatria",
+   "l": "Pediatria",
+   "turnos": 16,
+   "cons": 900,
+   "prim": 0.4,
+   "ind": 0.0
+  },
+  {
+   "k": "cardio",
+   "l": "Cardiologia",
+   "turnos": 8,
+   "cons": 450,
+   "prim": 0.35,
+   "ind": 0.0
+  },
+  {
+   "k": "endocrino",
+   "l": "Endocrinologia",
+   "turnos": 6,
+   "cons": 300,
+   "prim": 0.35,
+   "ind": 0.0
+  },
+  {
+   "k": "oftalmo",
+   "l": "Oftalmologia",
+   "turnos": 13,
+   "cons": 750,
+   "prim": 0.5,
+   "ind": 0.18
+  },
+  {
+   "k": "gineco",
+   "l": "Ginecologia e obstetrícia",
+   "turnos": 12,
+   "cons": 700,
+   "prim": 0.45,
+   "ind": 0.12
+  },
+  {
+   "k": "orto",
+   "l": "Ortopedia",
+   "turnos": 13,
+   "cons": 750,
+   "prim": 0.45,
+   "ind": 0.1
+  },
+  {
+   "k": "cirgeral",
+   "l": "Cirurgia geral",
+   "turnos": 8,
+   "cons": 450,
+   "prim": 0.5,
+   "ind": 0.45
+  },
+  {
+   "k": "uro",
+   "l": "Urologia",
+   "turnos": 6,
+   "cons": 300,
+   "prim": 0.45,
+   "ind": 0.25
+  },
+  {
+   "k": "otorrino",
+   "l": "Otorrinolaringologia",
+   "turnos": 6,
+   "cons": 300,
+   "prim": 0.45,
+   "ind": 0.18
+  },
+  {
+   "k": "vascular",
+   "l": "Cirurgia vascular",
+   "turnos": 4,
+   "cons": 200,
+   "prim": 0.45,
+   "ind": 0.25
+  }
+ ],
+ "int": [
+  {
+   "k": "clinica",
+   "l": "Clínica médica",
+   "v": 175,
+   "leito": "clin_adulto"
+  },
+  {
+   "k": "cirurgica",
+   "l": "Cirúrgica",
+   "v": 290,
+   "leito": "cir_adulto"
+  },
+  {
+   "k": "pediatria",
+   "l": "Pediatria",
+   "v": 60,
+   "leito": "ped"
+  },
+  {
+   "k": "obstetricia",
+   "l": "Obstetrícia",
+   "v": 160,
+   "leito": "obst"
+  }
+ ],
+ "uti": [
+  {
+   "k": "adulto",
+   "l": "UTI adulto",
+   "leitos": 10,
+   "tmp": 7,
+   "oc": [
+    0.55,
+    0.62,
+    0.68,
+    0.72,
+    0.76,
+    0.8,
+    0.82,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85
+   ]
+  },
+  {
+   "k": "ped",
+   "l": "UTI pediátrica",
+   "leitos": 6,
+   "tmp": 6,
+   "oc": [
+    0.4,
+    0.48,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.72,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "k": "neo",
+   "l": "UTI neonatal",
+   "leitos": 10,
+   "tmp": 12,
+   "oc": [
+    0.5,
+    0.58,
+    0.65,
+    0.7,
+    0.74,
+    0.78,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ ],
+ "par": [
+  {
+   "k": "custoHoraSala",
+   "l": "Custo variável da hora de sala (insumos de sala, gases, CME, enfermagem de sala) R$",
+   "v": 240,
+   "f": "r"
+  },
+  {
+   "k": "anestHora",
+   "l": "Anestesista R$ por hora de sala",
+   "v": 100,
+   "f": "r"
+  },
+  {
+   "k": "giro",
+   "l": "Tempo de giro de sala por cirurgia (h)",
+   "v": 0.5,
+   "f": "d"
+  },
+  {
+   "k": "custoDiariaEnf",
+   "l": "Custo variável da diária de enfermaria R$",
+   "v": 280,
+   "f": "r"
+  },
+  {
+   "k": "custoDiariaUti",
+   "l": "Custo variável da diária de UTI R$",
+   "v": 1500,
+   "f": "r"
+  },
+  {
+   "k": "complGlobal",
+   "l": "Complementação global sobre a tabela SUS (estado, município, programas)",
+   "v": 0,
+   "f": "p"
+  },
+  {
+   "k": "deducoes",
+   "l": "Deduções sobre a receita (impostos, glosas)",
+   "v": 0.03,
+   "f": "p"
+  },
+  {
+   "k": "custoFixoCC",
+   "l": "Custo fixo mensal do centro cirúrgico R$",
+   "v": 150000,
+   "f": "r"
+  }
+ ],
+ "proc": [
+  {
+   "esp": "Cirurgia geral",
+   "proc": "Colecistectomia videolaparoscópica",
+   "cod": "0407030034",
+   "qtd": 40,
+   "sus": 885,
+   "compl": 0,
+   "tempo": 1.5,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 540,
+   "opme": 0,
+   "hon": 350
+  },
+  {
+   "esp": "Cirurgia geral",
+   "proc": "Colecistectomia convencional",
+   "cod": "0407030026",
+   "qtd": 15,
+   "sus": 740,
+   "compl": 0,
+   "tempo": 1.5,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 360,
+   "opme": 0,
+   "hon": 300
+  },
+  {
+   "esp": "Cirurgia geral",
+   "proc": "Apendicectomia",
+   "cod": "0407020039",
+   "qtd": 20,
+   "sus": 380,
+   "compl": 0,
+   "tempo": 1.2,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 300,
+   "opme": 0,
+   "hon": 150
+  },
+  {
+   "esp": "Cirurgia geral",
+   "proc": "Hernioplastia inguinal ou crural unilateral",
+   "cod": "0407040102",
+   "qtd": 35,
+   "sus": 430,
+   "compl": 0,
+   "tempo": 1.0,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 210,
+   "opme": 120,
+   "hon": 170
+  },
+  {
+   "esp": "Cirurgia geral",
+   "proc": "Hernioplastia umbilical",
+   "cod": "0407040129",
+   "qtd": 20,
+   "sus": 330,
+   "compl": 0,
+   "tempo": 0.8,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 180,
+   "opme": 80,
+   "hon": 130
+  },
+  {
+   "esp": "Ortopedia",
+   "proc": "Artroplastia total primária do quadril",
+   "cod": "0408040092",
+   "qtd": 4,
+   "sus": 4500,
+   "compl": 0,
+   "tempo": 2.5,
+   "diar": 4,
+   "uti": 0,
+   "matmed": 900,
+   "opme": 5500,
+   "hon": 1800
+  },
+  {
+   "esp": "Ortopedia",
+   "proc": "Meniscectomia (videoartroscopia)",
+   "cod": "0408050896",
+   "qtd": 10,
+   "sus": 600,
+   "compl": 0,
+   "tempo": 1.2,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 360,
+   "opme": 300,
+   "hon": 240
+  },
+  {
+   "esp": "Ortopedia",
+   "proc": "Síndrome do túnel do carpo",
+   "cod": "0403020123",
+   "qtd": 12,
+   "sus": 350,
+   "compl": 0,
+   "tempo": 0.6,
+   "diar": 0,
+   "uti": 0,
+   "matmed": 90,
+   "opme": 0,
+   "hon": 140
+  },
+  {
+   "esp": "Ginecologia",
+   "proc": "Histerectomia total",
+   "cod": "0409060135",
+   "qtd": 12,
+   "sus": 750,
+   "compl": 0,
+   "tempo": 2.0,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 420,
+   "opme": 0,
+   "hon": 300
+  },
+  {
+   "esp": "Ginecologia",
+   "proc": "Laqueadura tubária",
+   "cod": "0409060186",
+   "qtd": 15,
+   "sus": 380,
+   "compl": 0,
+   "tempo": 0.8,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 150,
+   "opme": 0,
+   "hon": 150
+  },
+  {
+   "esp": "Ginecologia",
+   "proc": "Colpoperineoplastia anterior e posterior",
+   "cod": "0409070050",
+   "qtd": 8,
+   "sus": 480,
+   "compl": 0,
+   "tempo": 1.2,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 180,
+   "opme": 0,
+   "hon": 190
+  },
+  {
+   "esp": "Obstetrícia",
+   "proc": "Parto cesariano",
+   "cod": "0411010034",
+   "qtd": 60,
+   "sus": 560,
+   "compl": 0,
+   "tempo": 1.0,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 270,
+   "opme": 0,
+   "hon": 220
+  },
+  {
+   "esp": "Obstetrícia",
+   "proc": "Parto normal (sala PPP)",
+   "cod": "0310010039",
+   "qtd": 80,
+   "sus": 450,
+   "compl": 0,
+   "tempo": 0,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 150,
+   "opme": 0,
+   "hon": 180
+  },
+  {
+   "esp": "Oftalmologia",
+   "proc": "Facoemulsificação com implante de lente dobrável",
+   "cod": "0405050372",
+   "qtd": 60,
+   "sus": 772,
+   "compl": 0,
+   "tempo": 0.5,
+   "diar": 0,
+   "uti": 0,
+   "matmed": 150,
+   "opme": 250,
+   "hon": 310
+  },
+  {
+   "esp": "Urologia",
+   "proc": "Ressecção endoscópica de próstata",
+   "cod": "0409030040",
+   "qtd": 8,
+   "sus": 800,
+   "compl": 0,
+   "tempo": 1.5,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 360,
+   "opme": 0,
+   "hon": 320
+  },
+  {
+   "esp": "Urologia",
+   "proc": "Ureterolitotripsia transureteroscópica",
+   "cod": "0409010596",
+   "qtd": 6,
+   "sus": 900,
+   "compl": 0,
+   "tempo": 1.5,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 300,
+   "opme": 600,
+   "hon": 360
+  },
+  {
+   "esp": "Urologia",
+   "proc": "Vasectomia",
+   "cod": "0409040240",
+   "qtd": 10,
+   "sus": 330,
+   "compl": 0,
+   "tempo": 0.5,
+   "diar": 0,
+   "uti": 0,
+   "matmed": 70,
+   "opme": 0,
+   "hon": 130
+  },
+  {
+   "esp": "Urologia",
+   "proc": "Postectomia",
+   "cod": "0409050083",
+   "qtd": 12,
+   "sus": 220,
+   "compl": 0,
+   "tempo": 0.5,
+   "diar": 0,
+   "uti": 0,
+   "matmed": 60,
+   "opme": 0,
+   "hon": 90
+  },
+  {
+   "esp": "Otorrinolaringologia",
+   "proc": "Amigdalectomia com adenoidectomia",
+   "cod": "0404010032",
+   "qtd": 12,
+   "sus": 340,
+   "compl": 0,
+   "tempo": 1.0,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 150,
+   "opme": 0,
+   "hon": 140
+  },
+  {
+   "esp": "Otorrinolaringologia",
+   "proc": "Septoplastia",
+   "cod": "0404010482",
+   "qtd": 8,
+   "sus": 450,
+   "compl": 0,
+   "tempo": 1.2,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 180,
+   "opme": 0,
+   "hon": 180
+  },
+  {
+   "esp": "Cirurgia vascular",
+   "proc": "Tratamento cirúrgico de varizes bilateral",
+   "cod": "0406020566",
+   "qtd": 12,
+   "sus": 750,
+   "compl": 0,
+   "tempo": 2.0,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 240,
+   "opme": 0,
+   "hon": 300
+  },
+  {
+   "esp": "Proctologia",
+   "proc": "Hemorroidectomia",
+   "cod": "0407020284",
+   "qtd": 10,
+   "sus": 330,
+   "compl": 0,
+   "tempo": 0.8,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 150,
+   "opme": 0,
+   "hon": 130
+  },
+  {
+   "esp": "Cabeça e pescoço",
+   "proc": "Tireoidectomia total",
+   "cod": "0402010043",
+   "qtd": 4,
+   "sus": 780,
+   "compl": 0,
+   "tempo": 2.0,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 300,
+   "opme": 0,
+   "hon": 310
+  },
+  {
+   "esp": "Cirurgia pediátrica",
+   "proc": "Orquidopexia unilateral",
+   "cod": "0409040134",
+   "qtd": 6,
+   "sus": 300,
+   "compl": 0,
+   "tempo": 1.0,
+   "diar": 1,
+   "uti": 0,
+   "matmed": 120,
+   "opme": 0,
+   "hon": 120
+  },
+  {
+   "esp": "Cirurgia pediátrica",
+   "proc": "Tratamento cirúrgico de hidrocele",
+   "cod": "0409040215",
+   "qtd": 6,
+   "sus": 250,
+   "compl": 0,
+   "tempo": 0.8,
+   "diar": 0,
+   "uti": 0,
+   "matmed": 90,
+   "opme": 0,
+   "hon": 100
+  },
+  {
+   "esp": "Mastologia",
+   "proc": "Mastectomia simples",
+   "cod": "0410010065",
+   "qtd": 4,
+   "sus": 520,
+   "compl": 0,
+   "tempo": 1.5,
+   "diar": 2,
+   "uti": 0,
+   "matmed": 240,
+   "opme": 0,
+   "hon": 210
+  }
+ ]
+}
